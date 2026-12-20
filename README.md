@@ -1,6 +1,6 @@
-# Hi there 👋 我是 zhuiqiuat
+# 你好，我是 zhuiqiuat 👋
 
-后端开发 · 算法竞赛 · 喜欢把重复事脚本化的小工具
+后端开发 · 算法竞赛 · 自动化小工具爱好者
 
 [![Email](https://img.shields.io/badge/me@zqat.top-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@zqat.top)
 [![主页](https://img.shields.io/badge/zqat.cn-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://zqat.cn)
